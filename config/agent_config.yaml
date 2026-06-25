@@ -1,0 +1,15 @@
+# PredictFlow AI Agent Operational Configuration
+agent:
+  name: "PredictFlow Risk & Forecasting Agent"
+  version: "2.0.0"
+  log_file: "agent.log"
+
+security:
+  block_on_injection: true
+  redact_pii: true
+  max_allowed_temperature: 110.0  # Outlier threshold detection
+
+business_rules:
+  critical_sales_drop_percentage: 30.0
+  unemployment_risk_threshold: 8.5
+  fuel_price_alert_threshold: 3.7
